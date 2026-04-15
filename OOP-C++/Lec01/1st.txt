@@ -1,0 +1,12 @@
+OOPS = Object Oriented Programming System
+
+There are 4 pillars of OOPS :
+     1. Encapsulation
+     2. Abstraction
+     3. Inheritance 
+     4. Polymorphism
+
+
+1. Constructor.
+2. Destructor.
+
